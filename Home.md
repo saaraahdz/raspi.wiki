@@ -30,6 +30,9 @@ It takes the current time and compares it to the time in each row of the table a
 This code measures the CPU temperature of the Raspberry Pi and sends this data to ThingsBoard to monitor its status and be alert in case of very high temperature.      The code associated with this module is compiled together with the other components of the program and is designed to operate continuously, measuring the temperature of the Raspberry Pi periodically. Being constantly running, it remains alert to any change in the temperature of the device. Any variations are reflected in the console and simultaneously sent data to ThingsBoard for monitoring.
 An infinite loop is started to take measurements of the CPU temperature, opening the file containing this information. Every second, it is read and converted to a floating value in degrees Celsius. Finally, an HTTP POST request is made to the platform with the temperature as data in JSON format.
 
+**Logs**
+In the code we have also created two files in json format. In them, all data will be stored as well as the exact time and date at which they were collected. Thanks to these files, we will be able to analyze the data to focus on improving the proposed goals.
+
 **Sensors:**
 This code reads several sensors connected to a Raspberry Pi, including a humidity sensor, a light sensor, a temperature and humidity sensor, and an ultrasonic sensor. 
 Although the module is constantly running, the specific sensors it measures only activate its operation under specific conditions. In which case, you will be constantly monitoring thanks to the while True loop.
