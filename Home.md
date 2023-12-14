@@ -1,4 +1,9 @@
 # YELLOW SUBMARINE
+Our project’s main objective is to promote the practice of water sports at the “Ria de Bilbao” through an IoT system integrated into an underwater submarine, inspired by the iconic single "Yellow Submarine" by The Beatles. The purpose of this underwater device is to collect crucial information to assess environmental conditions and provide valuable data to water sports enthusiasts.
+We use web scraping techniques to obtain real-time information about the height of the water in the Ria de Bilbao from reliable web sources, as well as the incorporation of sensors to measure temperature and water movement. These sensors only activate when the submarine is submerged, ensuring accurate and efficient measurements and thus optimizing the use of the IoT battery. At night, when conditions are less conducive to water activities, the submarine emerges to recharge its battery, avoiding unnecessary measurements.
+We included a light in the submarine that only turns on when it is underwater. This makes it easier to locate the device, improving the user experience and minimizing the risk of loss or damage.
+We provide water sports enthusiasts with accurate and real-time information about the conditions in the Ria de Bilbao. This helps them make informed decisions about when and how to participate in their favorite sports activities.
+We facilitate the collection of data for further analysis. This will allow understanding of weather patterns and water conditions over time, contributing to the continuous improvement of the sports experience.
 
 ## HTTP & sensors
 
